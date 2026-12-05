@@ -1,0 +1,9 @@
+{
+  "question": "Which fictional hosting option should our demo team trial?",
+  "options": [{"id":"atlas","name":"Atlas"},{"id":"birch","name":"Birch"}],
+  "criteria": [{"id":"cost","name":"Affordability","weight":0.4},{"id":"speed","name":"Response speed","weight":0.4},{"id":"support","name":"Support coverage","weight":0.2}],
+  "sources": [
+    {"id":"atlas-spec","title":"Fictional Atlas spec","text":"Atlas costs 40 credits monthly. Median response time is 90 ms. Support is available 8 hours daily."},
+    {"id":"birch-spec","title":"Fictional Birch spec","text":"Birch costs 65 credits monthly. Median response time is 55 ms. Support is available 24 hours daily."}
+  ]
+}

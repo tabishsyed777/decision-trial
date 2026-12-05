@@ -1,0 +1,70 @@
+[
+  {
+    "role": "Researcher",
+    "output": {
+      "scores": [
+        {
+          "option_id": "atlas",
+          "criterion_id": "cost",
+          "score": 5,
+          "source_id": "atlas-spec",
+          "quote": "Atlas costs 40 credits monthly.",
+          "reason": "Illustrative scripted rating; higher is better."
+        },
+        {
+          "option_id": "atlas",
+          "criterion_id": "speed",
+          "score": 3,
+          "source_id": "atlas-spec",
+          "quote": "Median response time is 90 ms.",
+          "reason": "Illustrative scripted rating; higher is better."
+        },
+        {
+          "option_id": "atlas",
+          "criterion_id": "support",
+          "score": 2,
+          "source_id": "atlas-spec",
+          "quote": "Support is available 8 hours daily.",
+          "reason": "Illustrative scripted rating; higher is better."
+        },
+        {
+          "option_id": "birch",
+          "criterion_id": "cost",
+          "score": 3,
+          "source_id": "birch-spec",
+          "quote": "Birch costs 65 credits monthly.",
+          "reason": "Illustrative scripted rating; higher is better."
+        },
+        {
+          "option_id": "birch",
+          "criterion_id": "speed",
+          "score": 5,
+          "source_id": "birch-spec",
+          "quote": "Median response time is 55 ms.",
+          "reason": "Illustrative scripted rating; higher is better."
+        },
+        {
+          "option_id": "birch",
+          "criterion_id": "support",
+          "score": 5,
+          "source_id": "birch-spec",
+          "quote": "Support is available 24 hours daily.",
+          "reason": "Illustrative scripted rating; higher is better."
+        }
+      ]
+    }
+  },
+  {
+    "role": "Challenger",
+    "output": {
+      "issues": [
+        {
+          "option_id": "atlas",
+          "criterion_id": "cost",
+          "severity": "warning",
+          "reason": "The 0\u20135 rubric is subjective; weights and ratings need human review."
+        }
+      ]
+    }
+  }
+]

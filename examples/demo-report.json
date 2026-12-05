@@ -1,0 +1,194 @@
+{
+  "question": "Which fictional hosting option should our demo team trial?",
+  "mode": "scripted demo",
+  "verdict": {
+    "status": "recommendation",
+    "winner": "birch",
+    "ranking": [
+      {
+        "option_id": "birch",
+        "score": 4.2
+      },
+      {
+        "option_id": "atlas",
+        "score": 3.6
+      }
+    ],
+    "normalized_weights": {
+      "cost": 0.4,
+      "speed": 0.4,
+      "support": 0.2
+    },
+    "sensitivity": [
+      {
+        "criterion_id": "cost",
+        "weight_multiplier": 0.5,
+        "winner": "birch",
+        "ranking": [
+          {
+            "option_id": "birch",
+            "score": 4.5
+          },
+          {
+            "option_id": "atlas",
+            "score": 3.25
+          }
+        ]
+      },
+      {
+        "criterion_id": "cost",
+        "weight_multiplier": 1.5,
+        "winner": "birch",
+        "ranking": [
+          {
+            "option_id": "birch",
+            "score": 4.0
+          },
+          {
+            "option_id": "atlas",
+            "score": 3.8333333333333335
+          }
+        ]
+      },
+      {
+        "criterion_id": "speed",
+        "weight_multiplier": 0.5,
+        "winner": "birch",
+        "ranking": [
+          {
+            "option_id": "birch",
+            "score": 4.0
+          },
+          {
+            "option_id": "atlas",
+            "score": 3.75
+          }
+        ]
+      },
+      {
+        "criterion_id": "speed",
+        "weight_multiplier": 1.5,
+        "winner": "birch",
+        "ranking": [
+          {
+            "option_id": "birch",
+            "score": 4.333333333333333
+          },
+          {
+            "option_id": "atlas",
+            "score": 3.5
+          }
+        ]
+      },
+      {
+        "criterion_id": "support",
+        "weight_multiplier": 0.5,
+        "winner": "birch",
+        "ranking": [
+          {
+            "option_id": "birch",
+            "score": 4.111111111111112
+          },
+          {
+            "option_id": "atlas",
+            "score": 3.777777777777778
+          }
+        ]
+      },
+      {
+        "criterion_id": "support",
+        "weight_multiplier": 1.5,
+        "winner": "birch",
+        "ranking": [
+          {
+            "option_id": "birch",
+            "score": 4.272727272727273
+          },
+          {
+            "option_id": "atlas",
+            "score": 3.4545454545454546
+          }
+        ]
+      }
+    ],
+    "stable_in_tested_weight_variations": true
+  },
+  "scores": [
+    {
+      "option_id": "atlas",
+      "criterion_id": "cost",
+      "score": 5,
+      "source_id": "atlas-spec",
+      "quote": "Atlas costs 40 credits monthly.",
+      "reason": "Illustrative scripted rating; higher is better."
+    },
+    {
+      "option_id": "atlas",
+      "criterion_id": "speed",
+      "score": 3,
+      "source_id": "atlas-spec",
+      "quote": "Median response time is 90 ms.",
+      "reason": "Illustrative scripted rating; higher is better."
+    },
+    {
+      "option_id": "atlas",
+      "criterion_id": "support",
+      "score": 2,
+      "source_id": "atlas-spec",
+      "quote": "Support is available 8 hours daily.",
+      "reason": "Illustrative scripted rating; higher is better."
+    },
+    {
+      "option_id": "birch",
+      "criterion_id": "cost",
+      "score": 3,
+      "source_id": "birch-spec",
+      "quote": "Birch costs 65 credits monthly.",
+      "reason": "Illustrative scripted rating; higher is better."
+    },
+    {
+      "option_id": "birch",
+      "criterion_id": "speed",
+      "score": 5,
+      "source_id": "birch-spec",
+      "quote": "Median response time is 55 ms.",
+      "reason": "Illustrative scripted rating; higher is better."
+    },
+    {
+      "option_id": "birch",
+      "criterion_id": "support",
+      "score": 5,
+      "source_id": "birch-spec",
+      "quote": "Support is available 24 hours daily.",
+      "reason": "Illustrative scripted rating; higher is better."
+    }
+  ],
+  "issues": [
+    {
+      "option_id": "atlas",
+      "criterion_id": "cost",
+      "severity": "warning",
+      "reason": "The 0\u20135 rubric is subjective; weights and ratings need human review."
+    }
+  ],
+  "sources": [
+    {
+      "id": "atlas-spec",
+      "title": "Fictional Atlas spec",
+      "text": "Atlas costs 40 credits monthly. Median response time is 90 ms. Support is available 8 hours daily."
+    },
+    {
+      "id": "birch-spec",
+      "title": "Fictional Birch spec",
+      "text": "Birch costs 65 credits monthly. Median response time is 55 ms. Support is available 24 hours daily."
+    }
+  ],
+  "input_sha256": "9b4675d82fe20e7cb85267ed71fa50550a402b96cf101831f35558f0cd31379c",
+  "call_count": 2,
+  "limits": [
+    "Ratings and challenger review are subjective and may be wrong.",
+    "Exact-quote validation proves text occurrence, not that a quote supports a rating.",
+    "Weight sensitivity explores only specified one-at-a-time variations, not every possible preference.",
+    "Source content is not independently verified. No web browsing is performed."
+  ]
+}

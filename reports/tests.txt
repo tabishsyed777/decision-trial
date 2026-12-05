@@ -1,0 +1,21 @@
+test_blocking_review_abstains (test_decision.Tests.test_blocking_review_abstains) ... ok
+test_demo_workflow (test_decision.Tests.test_demo_workflow) ... ok
+test_duplicate_cell_rejected (test_decision.Tests.test_duplicate_cell_rejected) ... ok
+test_fabricated_quote (test_decision.Tests.test_fabricated_quote) ... ok
+test_live_transport_contract_on_local_server (test_decision.Tests.test_live_transport_contract_on_local_server) ... ok
+test_malformed_review (test_decision.Tests.test_malformed_review) ... ok
+test_missing_evidence_abstains (test_decision.Tests.test_missing_evidence_abstains) ... ok
+test_no_live_key (test_decision.Tests.test_no_live_key) ... ok
+test_provider_failure_is_not_demo_fallback (test_decision.Tests.test_provider_failure_is_not_demo_fallback) ... ok
+test_reject_duplicate_source (test_decision.Tests.test_reject_duplicate_source) ... ok
+test_reject_invalid_weights (test_decision.Tests.test_reject_invalid_weights) ... ok
+test_reject_sum_overflow (test_decision.Tests.test_reject_sum_overflow) ... ok
+test_score_range (test_decision.Tests.test_score_range) ... ok
+test_tie_is_explicit (test_decision.Tests.test_tie_is_explicit) ... ok
+test_unknown_citation (test_decision.Tests.test_unknown_citation) ... ok
+test_weight_sensitivity (test_decision.Tests.test_weight_sensitivity) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.512s
+
+OK
